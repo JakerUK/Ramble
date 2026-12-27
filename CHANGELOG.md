@@ -2,7 +2,7 @@
 
 Versions follow [Semantic Versioning](https://semver.org): fixes raise the last number, new features the middle one, and changes that break existing settings the first.
 
-## Unreleased
+## 1.8.1 - 2026-12-27
 
 - New app icon: a dark R on a yellow tile, on Windows and Mac.
 
