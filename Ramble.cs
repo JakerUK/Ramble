@@ -34,7 +34,7 @@ using WinForms = System.Windows.Forms;
 
 [assembly: AssemblyTitle("Ramble")]
 [assembly: AssemblyProduct("Ramble")]
-[assembly: AssemblyVersion("1.8.1.0")]
+[assembly: AssemblyVersion("1.8.2.0")]
 
 static class Program
 {
@@ -44,6 +44,7 @@ static class Program
         ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
         if (args.Contains("--test")) return Tests.Run(args.Contains("--live"));
         L.Code = Settings.AppLanguage;
+        if (Install.HandOver(args)) return 0;
 
         bool first;
         using (new Mutex(true, "Ramble.SingleInstance", out first))
@@ -65,6 +66,63 @@ static class Program
             GC.KeepAlive(app);
             return 0;
         }
+    }
+}
+
+// ---------------------------------------------------------------- Install
+
+// There is one installed Ramble, and your latest download is it, whatever its version: opening it puts it
+// there, in the Start menu and in what starts with Windows. A download from before that just opens it.
+static class Install
+{
+    // True when the installed copy has been started and this one should close.
+    public static bool HandOver(string[] args)
+    {
+        string folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Ramble");
+        string exe = Path.Combine(folder, "Ramble.exe"), me = WinForms.Application.ExecutablePath;
+        try
+        {
+            if (string.Equals(me, exe, StringComparison.OrdinalIgnoreCase))
+            {
+                if (Settings.StartWithWindows) Settings.StartWithWindows = true; // it may still point at an old copy
+                return false;
+            }
+            if (!File.Exists(exe) || File.GetLastWriteTimeUtc(me) >= File.GetLastWriteTimeUtc(exe)) // copying keeps the time
+            {
+                Directory.CreateDirectory(folder);
+                CloseOthers();
+                File.Copy(me, exe, true);
+                AddToStartMenu(exe);
+            }
+            Process.Start(new ProcessStartInfo(exe, string.Join(" ", args)) { UseShellExecute = false });
+            return true;
+        }
+        catch (Exception e) // if it can't be installed, it still runs from where it is
+        {
+            Debug.WriteLine(e);
+            return false;
+        }
+    }
+
+    // A download may be called "Ramble (2).exe", so go by the start of the name and what the file says it is.
+    static void CloseOthers()
+    {
+        int mine = Process.GetCurrentProcess().Id;
+        foreach (var p in Process.GetProcesses().Where(p => p.Id != mine && p.ProcessName.StartsWith("Ramble", StringComparison.OrdinalIgnoreCase)))
+            if (p.MainModule.FileVersionInfo.ProductName == "Ramble")
+            {
+                p.Kill();
+                p.WaitForExit(5000);
+            }
+    }
+
+    static void AddToStartMenu(string exe)
+    {
+        object shell = Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
+        object link = shell.GetType().InvokeMember("CreateShortcut", BindingFlags.InvokeMethod, null, shell,
+            new object[] { Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), "Ramble.lnk") });
+        link.GetType().InvokeMember("TargetPath", BindingFlags.SetProperty, null, link, new object[] { exe });
+        link.GetType().InvokeMember("Save", BindingFlags.InvokeMethod, null, link, null);
     }
 }
 

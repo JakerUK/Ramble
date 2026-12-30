@@ -41,7 +41,7 @@ Paste this into **PowerShell** to install Ramble, or to update it:
 irm https://raw.githubusercontent.com/JakeLoomi/Ramble/main/install.ps1 | iex
 ```
 
-Or open [`Ramble.exe`](https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe) yourself. If Windows warns that it's unsigned, choose **More info**, then **Run anyway**.
+Or open [`Ramble.exe`](https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe) yourself. If Windows warns that it's unsigned, choose **More info**, then **Run anyway**. It installs itself, and opening a later download replaces it, and your history and settings stay.
 
 You need 64-bit Windows 10 or 11.
 
