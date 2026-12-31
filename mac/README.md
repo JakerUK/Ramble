@@ -4,7 +4,7 @@ Press Control + Option + D, talk, and press it again. Tidied text is copied, and
 
 ## Install
 
-1. Download `Ramble-Mac.zip` from [Releases](https://github.com/JakeLoomi/Ramble/releases). Every release after 1.5.1 has it.
+1. Download `Ramble-Mac.zip` from [Releases](https://github.com/JakerUK/Ramble/releases). Every release after 1.5.1 has it.
 2. Open the zip and move Ramble to Applications.
 3. Open Ramble. macOS will say it can't check it, because it isn't notarised by Apple. Choose **Done**, then go to **System Settings > Privacy & Security** and choose **Open Anyway**.
 
@@ -14,7 +14,7 @@ To update, replace the app with the new one and do step 3 again. macOS may also 
 
 You may see this after an update, once or twice. Choose **Always Allow**. Ramble keeps your Groq key and the key to your history in Keychain, and macOS checks with you because it sees each new version as a different app. The password it asks for is your Mac login password, which goes to macOS and not to Ramble. If you chose Deny, nothing is lost: quit Ramble and open it again.
 
-Only allow it for a copy you downloaded from [Releases](https://github.com/JakeLoomi/Ramble/releases) or built yourself.
+Only allow it for a copy you downloaded from [Releases](https://github.com/JakerUK/Ramble/releases) or built yourself.
 
 ## Build it yourself
 

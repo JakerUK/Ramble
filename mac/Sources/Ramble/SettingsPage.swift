@@ -52,7 +52,7 @@ struct SettingsPage: View {
                 .accessibilityLabel(T("Report a bug or idea"))
         }
         Row("Ramble", T("Version {0}", version)) {
-            TextButton(text: T("See releases")) { openURL(URL(string: "https://github.com/JakeLoomi/Ramble/releases")!) }
+            TextButton(text: T("See releases")) { openURL(URL(string: "https://github.com/JakerUK/Ramble/releases")!) }
         }
     }
 

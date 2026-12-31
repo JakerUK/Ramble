@@ -1,10 +1,10 @@
 <h1 align="center"><img src="../assets/logo.svg" height="72" alt="Ramble"></h1>
 
 <p align="center">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/JakeLoomi/Ramble?style=flat" alt="Lizenz"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/JakerUK/Ramble?style=flat" alt="Lizenz"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Mac-lightgrey?style=flat" alt="Plattformen: Windows und Mac">
-  <a href="https://github.com/JakeLoomi/Ramble/releases/latest"><img src="https://img.shields.io/github/v/release/JakeLoomi/Ramble?style=flat&sort=semver" alt="Neueste Version"></a>
-  <a href="https://github.com/JakeLoomi/Ramble/releases"><img src="https://img.shields.io/github/downloads/JakeLoomi/Ramble/total?style=flat" alt="Downloads"></a>
+  <a href="https://github.com/JakerUK/Ramble/releases/latest"><img src="https://img.shields.io/github/v/release/JakerUK/Ramble?style=flat&sort=semver" alt="Neueste Version"></a>
+  <a href="https://github.com/JakerUK/Ramble/releases"><img src="https://img.shields.io/github/downloads/JakerUK/Ramble/total?style=flat" alt="Downloads"></a>
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe">Herunterladen</a> &middot;
+  <a href="https://github.com/JakerUK/Ramble/releases/latest/download/Ramble.exe">Herunterladen</a> &middot;
   <a href="../CHANGELOG.md">Änderungen</a> &middot;
-  <a href="https://github.com/JakeLoomi/Ramble/issues">Fehler melden</a>
+  <a href="https://github.com/JakerUK/Ramble/issues">Fehler melden</a>
 </p>
 
 ---
@@ -35,14 +35,14 @@ Ramble macht aus deiner Stimme sauberen Text in jeder App. Drück ein Tastenkür
 Füge das in **PowerShell** ein, um Ramble zu installieren oder zu aktualisieren:
 
 ```powershell
-irm https://raw.githubusercontent.com/JakeLoomi/Ramble/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/JakerUK/Ramble/main/install.ps1 | iex
 ```
 
-Oder öffne selbst [`Ramble.exe`](https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe). Wenn Windows warnt, dass die Datei nicht signiert ist, wähle **Weitere Informationen** und dann **Trotzdem ausführen**.
+Oder öffne selbst [`Ramble.exe`](https://github.com/JakerUK/Ramble/releases/latest/download/Ramble.exe). Wenn Windows warnt, dass die Datei nicht signiert ist, wähle **Weitere Informationen** und dann **Trotzdem ausführen**.
 
 Du brauchst 64-Bit-Windows 10 oder 11, ein Mikrofon und einen kostenlosen [Groq](https://groq.com)-Schlüssel. Die Einrichtung zeigt dir, wie du ihn bekommst.
 
-**Mac:** Lade [`Ramble-Mac.zip`](https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble-Mac.zip) herunter, öffne die Datei und zieh Ramble in den Ordner „Programme“. Du brauchst macOS 15 oder neuer. Das erste Öffnen und die Tastenkürzel erklärt die [Mac-Anleitung](../mac/README.md) (auf Englisch).
+**Mac:** Lade [`Ramble-Mac.zip`](https://github.com/JakerUK/Ramble/releases/latest/download/Ramble-Mac.zip) herunter, öffne die Datei und zieh Ramble in den Ordner „Programme“. Du brauchst macOS 15 oder neuer. Das erste Öffnen und die Tastenkürzel erklärt die [Mac-Anleitung](../mac/README.md) (auf Englisch).
 
 ## Funktionen
 
@@ -89,7 +89,7 @@ Die Zahl für Ramble ist unsere Schätzung: 200 Aufnahmen am Tag mit je etwa 30 
 ## Bauen
 
 ```powershell
-git clone https://github.com/JakeLoomi/Ramble.git
+git clone https://github.com/JakerUK/Ramble.git
 cd Ramble
 .\build.bat
 ```
