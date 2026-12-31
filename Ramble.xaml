@@ -557,6 +557,14 @@
             </DockPanel>
             <Border Style="{StaticResource Rule}"/>
             <DockPanel Style="{StaticResource Row}">
+              <Button x:Name="Report" Content="Report" DockPanel.Dock="Right" VerticalAlignment="Center" Margin="12,0,0,0" AutomationProperties.Name="Report a bug or idea"/>
+              <StackPanel VerticalAlignment="Center">
+                <TextBlock Style="{StaticResource Label}" Text="Report a bug or idea"/>
+                <TextBlock Style="{StaticResource Note}" Text="Opens a form on GitHub, which needs a free account"/>
+              </StackPanel>
+            </DockPanel>
+            <Border Style="{StaticResource Rule}"/>
+            <DockPanel Style="{StaticResource Row}">
               <Button x:Name="Updates" Content="See releases" DockPanel.Dock="Right" VerticalAlignment="Center" Margin="12,0,0,0"/>
               <StackPanel VerticalAlignment="Center">
                 <TextBlock Style="{StaticResource Label}" Text="Ramble"/>

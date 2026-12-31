@@ -2,6 +2,10 @@
 
 Versions follow [Semantic Versioning](https://semver.org): fixes raise the last number, new features the middle one, and changes that break existing settings the first.
 
+## Unreleased
+
+- Settings has a new **Report** button: it opens a short GitHub form for a bug or an idea, with your Ramble version and system filled in.
+
 ## 1.8.2 - 2026-12-30
 
 - Windows: opening a `Ramble.exe` you've just downloaded now replaces the one you had, so it's the one that starts with Windows and the one in the Start menu. Before, Windows could keep starting an older copy.

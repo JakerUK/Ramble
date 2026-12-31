@@ -2036,6 +2036,7 @@ class App
         Find<Button>("UsageCard").Click += (s, e) => Find<RadioButton>("LimitsTab").IsChecked = true;
         Find<Button>("GroqLimits").Click += (s, e) => Process.Start("https://console.groq.com/docs/rate-limits");
         Find<Button>("Updates").Click += (s, e) => Process.Start("https://github.com/JakeLoomi/Ramble/releases");
+        Find<Button>("Report").Click += (s, e) => Process.Start("https://github.com/JakerUK/Ramble/issues/new?template=report.yml&system=Windows&version=" + Assembly.GetExecutingAssembly().GetName().Version.ToString(3));
         Find<Button>("ChangeFolder").Click += (s, e) => ChangeFolder();
         Find<Button>("UpdateButton").Click += (s, e) => Process.Start(Updates.Page);
         var check = Find<CheckBox>("UpdatesSwitch");
