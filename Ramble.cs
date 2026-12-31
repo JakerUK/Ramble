@@ -587,7 +587,7 @@ static class History
 // Asks GitHub once a day what the newest version is. Nothing is downloaded, and nothing in the answer is used but that number.
 static class Updates
 {
-    public const string Page = "https://github.com/JakeLoomi/Ramble/releases/latest";
+    public const string Page = "https://github.com/JakerUK/Ramble/releases/latest";
     static readonly TimeSpan Day = TimeSpan.FromDays(1), Retry = TimeSpan.FromHours(1);
 
     // No cookies, so nothing ties one day's question to the next. The buffer size caps how much of an answer is read.
@@ -634,7 +634,7 @@ static class Updates
     {
         try
         {
-            using (var req = new HttpRequestMessage(HttpMethod.Get, "https://api.github.com/repos/JakeLoomi/Ramble/releases/latest"))
+            using (var req = new HttpRequestMessage(HttpMethod.Get, "https://api.github.com/repos/JakerUK/Ramble/releases/latest"))
             {
                 req.Headers.Add("User-Agent", "Ramble");
                 req.Headers.Add("Accept", "application/vnd.github+json");
@@ -2035,7 +2035,8 @@ class App
         Find<Button>("OpenFolder").Click += (s, e) => { Directory.CreateDirectory(Settings.Dir); Process.Start(Settings.Dir); };
         Find<Button>("UsageCard").Click += (s, e) => Find<RadioButton>("LimitsTab").IsChecked = true;
         Find<Button>("GroqLimits").Click += (s, e) => Process.Start("https://console.groq.com/docs/rate-limits");
-        Find<Button>("Updates").Click += (s, e) => Process.Start("https://github.com/JakeLoomi/Ramble/releases");
+        Find<Button>("Updates").Click += (s, e) => Process.Start("https://github.com/JakerUK/Ramble/releases");
+        Find<Button>("Report").Click += (s, e) => Process.Start("https://github.com/JakerUK/Ramble/issues/new?template=report.yml&system=Windows&version=" + Assembly.GetExecutingAssembly().GetName().Version.ToString(3));
         Find<Button>("ChangeFolder").Click += (s, e) => ChangeFolder();
         Find<Button>("UpdateButton").Click += (s, e) => Process.Start(Updates.Page);
         var check = Find<CheckBox>("UpdatesSwitch");

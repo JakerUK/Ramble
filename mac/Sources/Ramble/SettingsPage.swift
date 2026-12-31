@@ -47,10 +47,16 @@ struct SettingsPage: View {
         Row(T("Check for updates"), T("Asks GitHub once a day. Nothing about you is sent")) {
             Switch(name: T("Check for updates"), on: Binding(get: { dictation.checkUpdates }, set: { dictation.setCheckUpdates($0) }))
         }
-        Row("Ramble", T("Version {0}", Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")) {
-            TextButton(text: T("See releases")) { openURL(URL(string: "https://github.com/JakeLoomi/Ramble/releases")!) }
+        Row(T("Report a bug or idea"), T("Opens a form on GitHub, which needs a free account")) {
+            TextButton(text: T("Report")) { openURL(URL(string: "https://github.com/JakerUK/Ramble/issues/new?template=report.yml&system=Mac&version=\(version)")!) }
+                .accessibilityLabel(T("Report a bug or idea"))
+        }
+        Row("Ramble", T("Version {0}", version)) {
+            TextButton(text: T("See releases")) { openURL(URL(string: "https://github.com/JakerUK/Ramble/releases")!) }
         }
     }
+
+    private var version: String { Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "" }
 
     private var blocked: Bool { dictation.microphone == .denied || dictation.microphone == .restricted }
 }

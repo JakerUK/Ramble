@@ -1,4 +1,4 @@
-# Installs or updates Ramble for the current user: irm https://raw.githubusercontent.com/JakeLoomi/Ramble/main/install.ps1 | iex
+# Installs or updates Ramble for the current user: irm https://raw.githubusercontent.com/JakerUK/Ramble/main/install.ps1 | iex
 & {
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue' # the progress bar makes downloads crawl
@@ -7,7 +7,7 @@
 
     Write-Host 'Downloading Ramble...'
     New-Item -ItemType Directory -Force $folder | Out-Null
-    Invoke-WebRequest https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe -OutFile "$exe.new" -UseBasicParsing
+    Invoke-WebRequest https://github.com/JakerUK/Ramble/releases/latest/download/Ramble.exe -OutFile "$exe.new" -UseBasicParsing
 
     Get-Process Ramble -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process $_ -Force; $_.WaitForExit() }
     Move-Item "$exe.new" $exe -Force

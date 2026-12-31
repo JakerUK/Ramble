@@ -1,10 +1,10 @@
 <h1 align="center"><img src="assets/logo.svg" height="72" alt="Ramble"></h1>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/JakeLoomi/Ramble?style=flat" alt="Licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/JakerUK/Ramble?style=flat" alt="Licence"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Mac-lightgrey?style=flat" alt="Platforms: Windows and Mac">
-  <a href="https://github.com/JakeLoomi/Ramble/releases/latest"><img src="https://img.shields.io/github/v/release/JakeLoomi/Ramble?style=flat&sort=semver" alt="Latest release"></a>
-  <a href="https://github.com/JakeLoomi/Ramble/releases"><img src="https://img.shields.io/github/downloads/JakeLoomi/Ramble/total?style=flat" alt="Downloads"></a>
+  <a href="https://github.com/JakerUK/Ramble/releases/latest"><img src="https://img.shields.io/github/v/release/JakerUK/Ramble?style=flat&sort=semver" alt="Latest release"></a>
+  <a href="https://github.com/JakerUK/Ramble/releases"><img src="https://img.shields.io/github/downloads/JakerUK/Ramble/total?style=flat" alt="Downloads"></a>
 </p>
 
 <p align="center">
@@ -21,10 +21,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe">Windows</a> &middot;
-  <a href="https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble-Mac.zip">Mac</a> &middot;
+  <a href="https://github.com/JakerUK/Ramble/releases/latest/download/Ramble.exe">Windows</a> &middot;
+  <a href="https://github.com/JakerUK/Ramble/releases/latest/download/Ramble-Mac.zip">Mac</a> &middot;
   <a href="CHANGELOG.md">Changelog</a> &middot;
-  <a href="https://github.com/JakeLoomi/Ramble/issues">Issues</a>
+  <a href="https://github.com/JakerUK/Ramble/issues">Issues</a>
 </p>
 
 ---
@@ -38,16 +38,16 @@ Ramble turns your voice into clean text in any app. Press a shortcut, speak, and
 Paste this into **PowerShell** to install Ramble, or to update it:
 
 ```powershell
-irm https://raw.githubusercontent.com/JakeLoomi/Ramble/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/JakerUK/Ramble/main/install.ps1 | iex
 ```
 
-Or open [`Ramble.exe`](https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble.exe) yourself. If Windows warns that it's unsigned, choose **More info**, then **Run anyway**. It installs itself, and opening a later download replaces it, and your history and settings stay.
+Or open [`Ramble.exe`](https://github.com/JakerUK/Ramble/releases/latest/download/Ramble.exe) yourself. If Windows warns that it's unsigned, choose **More info**, then **Run anyway**. It installs itself, and opening a later download replaces it, and your history and settings stay.
 
 You need 64-bit Windows 10 or 11.
 
 ### Mac
 
-Download [`Ramble-Mac.zip`](https://github.com/JakeLoomi/Ramble/releases/latest/download/Ramble-Mac.zip), open it and move Ramble to Applications. The first time, macOS says it can't check the app, because Apple hasn't notarised it. Choose **Done**, then **Open Anyway** in **System Settings > Privacy & Security**.
+Download [`Ramble-Mac.zip`](https://github.com/JakerUK/Ramble/releases/latest/download/Ramble-Mac.zip), open it and move Ramble to Applications. The first time, macOS says it can't check the app, because Apple hasn't notarised it. Choose **Done**, then **Open Anyway** in **System Settings > Privacy & Security**.
 
 You need macOS 15 or later. It has its own shortcuts, and only types for you where macOS allows it. See the [Mac guide](mac/README.md).
 
@@ -102,7 +102,7 @@ Ramble's figure is our estimate: 200 recordings a day of about 30 words each. Yo
 ## Build
 
 ```powershell
-git clone https://github.com/JakeLoomi/Ramble.git
+git clone https://github.com/JakerUK/Ramble.git
 cd Ramble
 .\build.bat
 ```

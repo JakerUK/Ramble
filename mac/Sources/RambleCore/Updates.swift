@@ -3,7 +3,7 @@ import Foundation
 /// Whether there is a newer Ramble. GitHub is asked once a day, nothing is downloaded, and nothing in the answer is used but
 /// the version's number. Ported from Updates in the Windows app.
 public struct Updates: Sendable, Equatable {
-    public static let page = URL(string: "https://github.com/JakeLoomi/Ramble/releases/latest")!
+    public static let page = URL(string: "https://github.com/JakerUK/Ramble/releases/latest")!
     private static let day = 86_400.0, retry = 3_600.0, most = 256 * 1024
 
     /// When to ask next.
@@ -61,7 +61,7 @@ public struct Updates: Sendable, Equatable {
 
     /// Nil when it didn't work.
     public static func ask() async -> Data? {
-        var request = URLRequest(url: URL(string: "https://api.github.com/repos/JakeLoomi/Ramble/releases/latest")!)
+        var request = URLRequest(url: URL(string: "https://api.github.com/repos/JakerUK/Ramble/releases/latest")!)
         request.setValue("Ramble", forHTTPHeaderField: "User-Agent")
         request.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
         request.setValue("en", forHTTPHeaderField: "Accept-Language") // or the Mac adds your own languages

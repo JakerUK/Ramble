@@ -1,0 +1,18 @@
+name: Report a bug or request something
+description: Something broken, or something you'd like Ramble to do
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+      description: For a bug, say what you did and what you expected. Issues are public, so leave out anything private.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Ramble version
+  - type: input
+    id: system
+    attributes:
+      label: Windows or Mac
